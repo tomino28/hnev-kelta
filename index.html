@@ -6,6 +6,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#121810">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="ikony/ikona-192.png">
+<link rel="apple-touch-icon" href="ikony/ikona-180.png">
+<meta name="apple-mobile-web-app-title" content="Hnev Kelta">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Hnev Kelta</title>
 <meta name="claude:search" content="Hnev Kelta. Hrateľný prototyp akčného RPG zhora v prehliadači s maľovanou, textúrovanou krajinou, rímskymi kamennými cestami, palisádami a strážnymi vežami: Samo, obyčajný muž z osady pod Karpatmi, bojuje zblízka so zvieratami zmutovanými Esenciou života a s rímskymi légiami, ktoré hľadajú nesmrteľnosť. Putuje po ostrovnej mape krajov, plní úlohy druida, zbiera zbrane, rozdeľuje body a perky. Historické fantasy ARPG s humorom, podobné hrám ako Diablo.">
 <style>
@@ -415,5 +420,6 @@ h1{font:400 clamp(30px,5vw,46px)/1.05 "Uncial Antiqua",serif;margin:0;color:var(
 <section class="band" style="padding-top:0"><div class="best"><div id="bestiar"></div></div></section>
 
 <script src="hra.js"></script>
+<script>try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&window.top===window)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}catch(e){}</script>
 </body>
 </html>

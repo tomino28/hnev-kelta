@@ -1,0 +1,17 @@
+{
+  "name": "Hnev Kelta",
+  "short_name": "Hnev Kelta",
+  "description": "Akčné RPG o Samovi, ktorý bráni Havránok pred Rimanmi.",
+  "lang": "sk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#121810",
+  "theme_color": "#121810",
+  "icons": [
+    {"src": "ikony/ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "ikony/ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "ikony/ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
